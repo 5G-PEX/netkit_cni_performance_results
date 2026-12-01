@@ -1,0 +1,49 @@
+# Test platform of the paper "netkit-simple-cni: A Minimal, Extensible netkit CNI
+# and the Per-Program Cost of Extension". Taken from the runs' env.txt files.
+tag: xeon-silver-4509y_mlx5-25g_linux-6.11
+
+cpu:
+  model: Intel Xeon Silver 4509Y
+  sockets: 2
+  cores_per_socket: 8
+  threads_per_core: 2
+  logical_cpus: 32
+  numa:
+    node0: 0-7,16-23
+    node1: 8-15,24-31
+
+nic:
+  model: NVIDIA/Mellanox ConnectX, dual-port 25 GbE   # exact model not recorded
+  driver: mlx5_core 25.01-0.6.0
+  firmware: 26.39.1002 (PSID MT_0000000531)
+  numa_node: 0
+  ports: ens2f0np0, ens2f1np1, cabled to each other with a DAC cable
+  mode: legacy (no VFs, no switchdev)
+  offloads: rx/tx checksumming, TSO and GRO on; LRO off
+
+os:
+  distribution: Ubuntu 24.10
+  kernel: 6.11.0-29-generic
+  cmdline: >-
+    default_hugepagesz=1G hugepagesz=1G hugepages=8 iommu=pt intel_iommu=on
+    pci=assign-busses
+  spectre_v2: >-
+    Enhanced / Automatic IBRS; IBPB: conditional; RSB filling;
+    PBRSB-eIBRS: SW sequence; BHI: BHI_DIS_S
+  irq_time_accounting: false   # CONFIG_IRQ_TIME_ACCOUNTING not set
+
+power:
+  default: schedutil governor, all idle states enabled
+  pinned: >-
+    performance governor and C6 disabled on the benchmark cores; each run's
+    env.txt records whether it was pinned (power_pin=yes)
+
+tools:
+  iproute2: 6.10.0 (libbpf 1.4.5)
+  bpftool: 7.5.0
+  iperf3: 3.17.1
+  netperf: 2.7.1
+  perf: 6.11.11
+  openvswitch: 3.4.0
+  k3s: v1.36.4+k3s1
+  cilium: chart 1.20.2, image v1.20.1, cilium-cli v0.20.1

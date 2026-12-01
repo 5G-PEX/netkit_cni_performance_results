@@ -1,0 +1,65 @@
+## nk-veth, deployment d1
+2026-09-26T18:42:35+00:00
+NAME    STATUS   ROLES           AGE   VERSION        INTERNAL-IP       EXTERNAL-IP   OS-IMAGE       KERNEL-VERSION              CONTAINER-RUNTIME
+testhost   Ready    control-plane   14s   v1.36.4+k3s1   137.158.127.179   <none>        Ubuntu 24.10   6.11.0-29-generic (amd64)   containerd://2.3.4-k3s1.36
+NAMESPACE     NAME                                      READY   STATUS    RESTARTS   AGE   IP          NODE    NOMINATED NODE   READINESS GATES
+default       bench-c                                   1/1     Running   0          4s    10.42.0.5   testhost   <none>           <none>
+default       bench-s                                   1/1     Running   0          4s    10.42.0.4   testhost   <none>           <none>
+kube-system   coredns-54996dc9b4-mkm5x                  1/1     Running   0          8s    10.42.0.3   testhost   <none>           <none>
+kube-system   local-path-provisioner-77b9867795-bb24f   1/1     Running   0          8s    10.42.0.2   testhost   <none>           <none>
+### client attachment vtbbfb535a
+8208: vtbbfb535a@if8207: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether 6e:ef:65:46:c3:1d brd ff:ff:ff:ff:ff:ff link-netns cni-c9c008c5-7fab-6c46-a54d-96691f12cd5d promiscuity 0 allmulti 0 minmtu 68 maxmtu 65535 
+    veth addrgenmode eui64 numtxqueues 32 numrxqueues 32 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+xdp:
+
+tc:
+vtbbfb535a(8208) tcx/ingress nk_ingress prog_id 8686 link_id 2025 
+
+flow_dissector:
+
+netfilter:
+
+### eno1
+xdp:
+
+tc:
+
+flow_dissector:
+
+netfilter:
+
+{
+  "cniVersion": "1.0.0",
+  "name": "netkit-k8s",
+  "plugins": [
+    {
+      "type": "netkit-simple-cni",
+      "mode": "l2",
+      "device": "veth",
+      "datapath": "bpf",
+      "gatewayDevice": "nkgw0",
+      "ipMasq": true,
+      "ipam": {
+        "type": "host-local",
+        "subnet": "10.42.0.0/16",
+        "gateway": "10.42.0.1",
+        "routes": [
+          {
+            "dst": "0.0.0.0/0"
+          }
+        ]
+      }
+    },
+    {
+      "type": "portmap",
+      "capabilities": {
+        "portMappings": true
+      },
+      "snat": true
+    }
+  ]
+}
+-N NKCNI-POSTROUTING
+-A NKCNI-POSTROUTING -s 10.42.0.0/16 ! -d 10.42.0.0/16 -m comment --comment "netkit-simple-cni:netkit-k8s" -j MASQUERADE
+-A NKCNI-POSTROUTING -s 10.42.0.0/16 -m conntrack --ctstate DNAT -m comment --comment "netkit-simple-cni:netkit-k8s" -j SNAT --to-source 10.42.0.1

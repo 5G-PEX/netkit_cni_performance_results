@@ -1,0 +1,35 @@
+## netkit-null1
+{
+  "cniVersion": "1.0.0",
+  "name": "nkb5-netkit-null1",
+  "plugins": [
+    {
+      "type": "netkit-simple-cni",
+      "mode": "l3",
+      "device": "netkit",
+      "datapath": "bpf",
+      "gatewayDevice": "nkbgw0",
+      "ipMasq": true,
+      "ipam": {
+        "type": "host-local",
+        "subnet": "10.101.0.0/16",
+        "gateway": "10.101.0.1"
+      }
+    },
+    {
+      "type": "netkit-ext",
+      "extensions": [
+        "nk_null"
+      ]
+    }
+  ]
+}
+### netkit_peer of nk43277bda, in order
+5983: sched_cls  name nk_null_peer  tag 59904229c5a1f55d  gpl
+5976: sched_cls  name nk_peer  tag 4a70177bc033d44d  gpl
+### links
+nk102c3c20@netkit_peer@nk_peer
+nk43277bda@netkit_peer@nk_peer
+--
+nk102c3c20@netkit_peer@nk_null_peer
+nk43277bda@netkit_peer@nk_null_peer

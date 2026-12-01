@@ -1,0 +1,27 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "nkb2-ovs0",
+      "mac": "7e:cf:12:07:fa:45"
+    },
+    {
+      "name": "veth54061eaa",
+      "mac": "7a:61:f4:9d:54:1b"
+    },
+    {
+      "name": "eth0",
+      "mac": "4a:13:ea:98:fe:79",
+      "sandbox": "/var/run/netns/b2-ovs-kernel-c"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.87.0.3/16",
+      "gateway": "10.87.0.1",
+      "interface": 2
+    }
+  ],
+  "routes": [{"dst":"0.0.0.0/0"}],
+  "dns": {}
+}

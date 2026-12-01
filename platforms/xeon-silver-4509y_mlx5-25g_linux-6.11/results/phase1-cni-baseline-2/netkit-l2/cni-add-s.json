@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "nk1a75030c",
+      "mac": "66:11:aa:55:ca:72"
+    },
+    {
+      "name": "eth0",
+      "mac": "e2:ed:8e:65:6a:0c",
+      "sandbox": "/var/run/netns/b-netkit-l2-s"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.71.0.2/16",
+      "gateway": "10.71.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.71.0.1"
+    }
+  ],
+  "dns": {}
+}

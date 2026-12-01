@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "vt38650bfd",
+      "mac": "82:b0:0b:19:b6:b6"
+    },
+    {
+      "name": "eth0",
+      "mac": "fa:f7:6f:cf:e9:66",
+      "sandbox": "/var/run/netns/b5-veth-null1-c"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.107.0.3/16",
+      "gateway": "10.107.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.107.0.1"
+    }
+  ],
+  "dns": {}
+}

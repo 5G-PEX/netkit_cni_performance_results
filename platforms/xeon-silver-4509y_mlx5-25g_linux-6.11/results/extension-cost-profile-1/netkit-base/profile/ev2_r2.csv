@@ -1,0 +1,8 @@
+# started on Sat Sep 26 22:13:09 2026
+
+20472602165,,cycles,5008042281,100.00,,
+1709335928,,frontend_retired.l1i_miss,5008041694,100.00,,
+493903991,,icache_data.stalls,5008040747,100.00,,
+5836,,itlb_misses.walk_completed,5008039812,100.00,,
+479180548,,int_misc.clear_resteer_cycles,5008038604,100.00,,
+5546477,,baclears.any,5008037143,100.00,,

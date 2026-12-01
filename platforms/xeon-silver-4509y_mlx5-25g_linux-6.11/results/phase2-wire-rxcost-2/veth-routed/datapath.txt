@@ -1,0 +1,38 @@
+## veth-routed
+{
+  "cniVersion": "1.0.0",
+  "name": "nkb3-veth-routed",
+  "plugins": [
+    {
+      "type": "netkit-simple-cni",
+      "mode": "l2",
+      "device": "veth",
+      "datapath": "host",
+      "gatewayDevice": "nkbgw0",
+      "ipMasq": false,
+      "ipam": {
+        "type": "host-local",
+        "subnet": "10.96.0.0/16",
+        "gateway": "10.96.0.1"
+      }
+    }
+  ]
+}
+### container netns
+5238: eth0@if5239: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether a2:1e:ba:8c:2f:7a brd ff:ff:ff:ff:ff:ff link-netnsid 0 promiscuity 0 allmulti 0 minmtu 68 maxmtu 65535 
+    veth numtxqueues 32 numrxqueues 32 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+    inet 10.96.0.2/16 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::a01e:baff:fe8c:2f7a/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+default via 10.96.0.1 dev eth0 onlink 
+10.96.0.0/16 dev eth0 proto kernel scope link src 10.96.0.2 
+### container eth0 offloads
+tx-checksumming: on
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: off
+### host route to the remote
+10.90.0.2 dev ens2f0np0 src 10.90.0.1 uid 0 
+    cache 

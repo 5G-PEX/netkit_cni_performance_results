@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "vtfe606932",
+      "mac": "f6:fd:91:61:af:97"
+    },
+    {
+      "name": "eth0",
+      "mac": "1a:8c:07:98:e0:da",
+      "sandbox": "/var/run/netns/b2-veth-routed-c"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.85.0.3/16",
+      "gateway": "10.85.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.85.0.1"
+    }
+  ],
+  "dns": {}
+}

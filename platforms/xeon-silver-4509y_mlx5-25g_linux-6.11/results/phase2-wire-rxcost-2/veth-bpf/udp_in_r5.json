@@ -1,0 +1,385 @@
+{
+	"start":	{
+		"connected":	[{
+				"socket":	5,
+				"local_host":	"10.93.0.2",
+				"local_port":	10618,
+				"remote_host":	"10.90.0.2",
+				"remote_port":	5201
+			}],
+		"version":	"iperf 3.17.1",
+		"system_info":	"Linux testhost 6.11.0-29-generic #29-Ubuntu SMP PREEMPT_DYNAMIC Fri Jun 13 20:29:41 UTC 2025 x86_64",
+		"timestamp":	{
+			"time":	"Sat, 26 Sep 2026 09:36:47 GMT",
+			"timesecs":	1790415407
+		},
+		"connecting_to":	{
+			"host":	"10.90.0.2",
+			"port":	5201
+		},
+		"cookie":	"pmwiaqafejrgrfm5wefht7ucn4aclg3aloc4",
+		"target_bitrate":	0,
+		"fq_rate":	0,
+		"sock_bufsize":	0,
+		"sndbuf_actual":	212992,
+		"rcvbuf_actual":	212992,
+		"test_start":	{
+			"protocol":	"UDP",
+			"num_streams":	1,
+			"blksize":	64,
+			"omit":	0,
+			"duration":	10,
+			"bytes":	0,
+			"blocks":	0,
+			"reverse":	1,
+			"tos":	0,
+			"target_bitrate":	0,
+			"bidir":	0,
+			"fqrate":	0,
+			"interval":	1
+		}
+	},
+	"intervals":	[{
+			"streams":	[{
+					"socket":	5,
+					"start":	0,
+					"end":	1.000321,
+					"seconds":	1.00032103061676,
+					"bytes":	55937856,
+					"bits_per_second":	447359231.989841,
+					"jitter_ms":	0.00022237902944461917,
+					"lost_packets":	0,
+					"packets":	874029,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	0,
+				"end":	1.000321,
+				"seconds":	1.00032103061676,
+				"bytes":	55937856,
+				"bits_per_second":	447359231.989841,
+				"jitter_ms":	0.00022237902944461917,
+				"lost_packets":	0,
+				"packets":	874029,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	1.000321,
+					"end":	2.000189,
+					"seconds":	0.99986797571182251,
+					"bytes":	56025664,
+					"bits_per_second":	448264493.80070931,
+					"jitter_ms":	0.00017011521225294938,
+					"lost_packets":	0,
+					"packets":	875401,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	1.000321,
+				"end":	2.000189,
+				"seconds":	0.99986797571182251,
+				"bytes":	56025664,
+				"bits_per_second":	448264493.80070931,
+				"jitter_ms":	0.00017011521225294938,
+				"lost_packets":	0,
+				"packets":	875401,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	2.000189,
+					"end":	3.000183,
+					"seconds":	0.99999397993087769,
+					"bytes":	55992512,
+					"bits_per_second":	447942792.64657456,
+					"jitter_ms":	0.00017846236702623541,
+					"lost_packets":	0,
+					"packets":	874883,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	2.000189,
+				"end":	3.000183,
+				"seconds":	0.99999397993087769,
+				"bytes":	55992512,
+				"bits_per_second":	447942792.64657456,
+				"jitter_ms":	0.00017846236702623541,
+				"lost_packets":	0,
+				"packets":	874883,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	3.000183,
+					"end":	4.000301,
+					"seconds":	1.0001180171966553,
+					"bytes":	55703232,
+					"bits_per_second":	445573270.69168842,
+					"jitter_ms":	0.0004952057251389803,
+					"lost_packets":	1795,
+					"packets":	872158,
+					"lost_percent":	0.205811332350331,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	3.000183,
+				"end":	4.000301,
+				"seconds":	1.0001180171966553,
+				"bytes":	55703232,
+				"bits_per_second":	445573270.69168842,
+				"jitter_ms":	0.0004952057251389803,
+				"lost_packets":	1795,
+				"packets":	872158,
+				"lost_percent":	0.205811332350331,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	4.000301,
+					"end":	5.000338,
+					"seconds":	1.0000369548797607,
+					"bytes":	55931904,
+					"bits_per_second":	447438696.95675367,
+					"jitter_ms":	0.000291598815237328,
+					"lost_packets":	0,
+					"packets":	873936,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	4.000301,
+				"end":	5.000338,
+				"seconds":	1.0000369548797607,
+				"bytes":	55931904,
+				"bits_per_second":	447438696.95675367,
+				"jitter_ms":	0.000291598815237328,
+				"lost_packets":	0,
+				"packets":	873936,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	5.000338,
+					"end":	6.000342,
+					"seconds":	1.0000040531158447,
+					"bytes":	55957632,
+					"bits_per_second":	447659241.58523488,
+					"jitter_ms":	0.00031675712957719238,
+					"lost_packets":	0,
+					"packets":	874338,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	5.000338,
+				"end":	6.000342,
+				"seconds":	1.0000040531158447,
+				"bytes":	55957632,
+				"bits_per_second":	447659241.58523488,
+				"jitter_ms":	0.00031675712957719238,
+				"lost_packets":	0,
+				"packets":	874338,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	6.000342,
+					"end":	7.000293,
+					"seconds":	0.99995100498199463,
+					"bytes":	55969664,
+					"bits_per_second":	447779250.95246285,
+					"jitter_ms":	0.000777168069638544,
+					"lost_packets":	0,
+					"packets":	874526,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	6.000342,
+				"end":	7.000293,
+				"seconds":	0.99995100498199463,
+				"bytes":	55969664,
+				"bits_per_second":	447779250.95246285,
+				"jitter_ms":	0.000777168069638544,
+				"lost_packets":	0,
+				"packets":	874526,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	7.000293,
+					"end":	8.00033,
+					"seconds":	1.0000369548797607,
+					"bytes":	55893632,
+					"bits_per_second":	447132532.27103281,
+					"jitter_ms":	0.00025144130043959414,
+					"lost_packets":	0,
+					"packets":	873338,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	7.000293,
+				"end":	8.00033,
+				"seconds":	1.0000369548797607,
+				"bytes":	55893632,
+				"bits_per_second":	447132532.27103281,
+				"jitter_ms":	0.00025144130043959414,
+				"lost_packets":	0,
+				"packets":	873338,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	8.00033,
+					"end":	9.00022,
+					"seconds":	0.9998900294303894,
+					"bytes":	55936576,
+					"bits_per_second":	447541824.429357,
+					"jitter_ms":	0.00018284262141035054,
+					"lost_packets":	0,
+					"packets":	874009,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	8.00033,
+				"end":	9.00022,
+				"seconds":	0.9998900294303894,
+				"bytes":	55936576,
+				"bits_per_second":	447541824.429357,
+				"jitter_ms":	0.00018284262141035054,
+				"lost_packets":	0,
+				"packets":	874009,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}, {
+			"streams":	[{
+					"socket":	5,
+					"start":	9.00022,
+					"end":	10.000187,
+					"seconds":	0.99996697902679443,
+					"bytes":	55929664,
+					"bits_per_second":	447452087.30338562,
+					"jitter_ms":	0.00010131407861464733,
+					"lost_packets":	0,
+					"packets":	873901,
+					"lost_percent":	0,
+					"omitted":	false,
+					"sender":	false
+				}],
+			"sum":	{
+				"start":	9.00022,
+				"end":	10.000187,
+				"seconds":	0.99996697902679443,
+				"bytes":	55929664,
+				"bits_per_second":	447452087.30338562,
+				"jitter_ms":	0.00010131407861464733,
+				"lost_packets":	0,
+				"packets":	873901,
+				"lost_percent":	0,
+				"omitted":	false,
+				"sender":	false
+			}
+		}],
+	"end":	{
+		"streams":	[{
+				"udp":	{
+					"socket":	5,
+					"start":	0,
+					"end":	10.000241,
+					"seconds":	10.000241,
+					"bytes":	559403648,
+					"bits_per_second":	447512133.357586,
+					"jitter_ms":	0.00010131407861464733,
+					"lost_packets":	1795,
+					"packets":	8740682,
+					"lost_percent":	0.020536154959075275,
+					"out_of_order":	0,
+					"sender":	false
+				}
+			}],
+		"sum":	{
+			"start":	0,
+			"end":	10.000187,
+			"seconds":	10.000187,
+			"bytes":	559403648,
+			"bits_per_second":	447512133.357586,
+			"jitter_ms":	0.00010131407861464733,
+			"lost_packets":	1795,
+			"packets":	8740682,
+			"lost_percent":	0.020536154959075275,
+			"sender":	false
+		},
+		"sum_sent":	{
+			"start":	0,
+			"end":	10.000241,
+			"seconds":	10.000241,
+			"bytes":	559403648,
+			"bits_per_second":	447512133.357586,
+			"jitter_ms":	0,
+			"lost_packets":	0,
+			"packets":	8740682,
+			"lost_percent":	0,
+			"sender":	true
+		},
+		"sum_received":	{
+			"start":	0,
+			"end":	10.000187,
+			"seconds":	10.000187,
+			"bytes":	559278336,
+			"bits_per_second":	447414302.15254974,
+			"jitter_ms":	0.00010131407861464733,
+			"lost_packets":	1795,
+			"packets":	8740519,
+			"lost_percent":	0.020536154959075275,
+			"sender":	false
+		},
+		"cpu_utilization_percent":	{
+			"host_total":	82.4585655109658,
+			"host_user":	12.804625803403354,
+			"host_system":	69.653939707562429,
+			"remote_total":	99.9995300114207,
+			"remote_user":	7.5952154362648985,
+			"remote_system":	92.404314575155823
+		}
+	}
+}

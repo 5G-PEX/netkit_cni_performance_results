@@ -1,0 +1,46 @@
+## cilium-netkit, deployment d2
+2026-09-26T18:54:12+00:00
+NAME    STATUS   ROLES           AGE   VERSION        INTERNAL-IP       EXTERNAL-IP   OS-IMAGE       KERNEL-VERSION              CONTAINER-RUNTIME
+testhost   Ready    control-plane   43s   v1.36.4+k3s1   137.158.127.179   <none>        Ubuntu 24.10   6.11.0-29-generic (amd64)   containerd://2.3.4-k3s1.36
+NAMESPACE     NAME                                      READY   STATUS    RESTARTS   AGE   IP                NODE    NOMINATED NODE   READINESS GATES
+default       bench-c                                   1/1     Running   0          5s    10.42.0.74        testhost   <none>           <none>
+default       bench-s                                   1/1     Running   0          5s    10.42.0.82        testhost   <none>           <none>
+kube-system   cilium-cnhwv                              1/1     Running   0          37s   137.158.127.179   testhost   <none>           <none>
+kube-system   cilium-envoy-7t8ql                        1/1     Running   0          37s   137.158.127.179   testhost   <none>           <none>
+kube-system   cilium-operator-7c975fd8f8-w8rsg          1/1     Running   0          37s   137.158.127.179   testhost   <none>           <none>
+kube-system   coredns-54996dc9b4-cxbtj                  1/1     Running   0          37s   10.42.0.240       testhost   <none>           <none>
+kube-system   local-path-provisioner-77b9867795-mrb6z   1/1     Running   0          37s   10.42.0.12        testhost   <none>           <none>
+### client attachment lxc25a24e4ba9a1
+8232: lxc25a24e4ba9a1@if8231: <BROADCAST,MULTICAST,NOARP,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether 00:00:00:00:00:00 brd ff:ff:ff:ff:ff:ff link-netns cni-c67c8946-c817-9a19-8f4d-78869de5b270 promiscuity 0 allmulti 0 minmtu 68 maxmtu 65535 
+    netkit mode l3 type primary policy forward addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+xdp:
+
+tc:
+lxc25a24e4ba9a1(8232) netkit/peer cil_from_container prog_id 9261 link_id 2075 
+
+flow_dissector:
+
+netfilter:
+
+### eno1
+xdp:
+
+tc:
+eno1(3) tcx/ingress cil_from_netdev prog_id 9197 link_id 2066 
+eno1(3) tcx/egress cil_to_netdev prog_id 9188 link_id 2067 
+
+flow_dissector:
+
+netfilter:
+
+KubeProxyReplacement:   True   [eno1   137.158.127.179 fe80::7ec2:55ff:fe88:9ebc (Direct Routing)]
+Cilium:                 Ok   1.20.2 (v1.20.2-e0dc92bd)
+Routing:                Network: Native   Host: BPF
+Device Mode:            netkit
+Masquerading:           BPF   [eno1]   10.42.0.0/16  [IPv4: Enabled, IPv6: Disabled]
+KubeProxyReplacement Details:
+  Socket LB:            Enabled
+  Socket LB Tracing:    Enabled
+  Socket LB Coverage:   Full
+  Devices:              eno1   137.158.127.179 fe80::7ec2:55ff:fe88:9ebc (Direct Routing)

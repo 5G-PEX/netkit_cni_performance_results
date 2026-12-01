@@ -1,0 +1,8 @@
+# started on Sat Sep 26 22:17:38 2026
+
+20484214451,,cycles,5006044085,100.00,,
+39666388249,,instructions,5006042504,100.00,1.94,insn per cycle
+6531409652,,br_inst_retired.all_branches,5006042043,100.00,,
+85981484,,br_inst_retired.indirect,5006041209,100.00,,
+27031344,,br_misp_retired.all_branches,5006040271,100.00,,
+24500131,,br_misp_retired.indirect,5006038927,100.00,,

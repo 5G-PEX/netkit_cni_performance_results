@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "vt33bbb94f",
+      "mac": "82:b1:ec:dc:ed:75"
+    },
+    {
+      "name": "eth0",
+      "mac": "62:f5:0c:5c:58:f9",
+      "sandbox": "/var/run/netns/b3-veth-bpf-c"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.93.0.2/16",
+      "gateway": "10.93.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.93.0.1"
+    }
+  ],
+  "dns": {}
+}

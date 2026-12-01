@@ -1,0 +1,46 @@
+## netkit-l2
+{
+  "type": "netkit-simple-cni",
+  "mode": "l2",
+  "device": "netkit",
+  "gatewayDevice": "nkbgw0",
+  "ipMasq": true,
+  "ipam": {
+    "type": "host-local",
+    "subnet": "10.71.0.0/16",
+    "gateway": "10.71.0.1"
+  },
+  "cniVersion": "1.0.0",
+  "name": "nkb-netkit-l2"
+}
+### client-side host links
+2581: nk9db18cf5@if2580: <BROADCAST,MULTICAST,NOARP,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether 00:00:00:00:00:00 brd ff:ff:ff:ff:ff:ff link-netns b-netkit-l3-s promiscuity 0 allmulti 0 minmtu 68 maxmtu 65535 
+    netkit mode l3 type primary policy forward addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+2583: nkf7677ca1@if2582: <BROADCAST,MULTICAST,NOARP,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether 00:00:00:00:00:00 brd ff:ff:ff:ff:ff:ff link-netns b-netkit-l3-c promiscuity 0 allmulti 0 minmtu 68 maxmtu 65535 
+    netkit mode l3 type primary policy forward addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+2585: nk1a75030c@if2584: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether 66:11:aa:55:ca:72 brd ff:ff:ff:ff:ff:ff link-netns b-netkit-l2-s promiscuity 0 allmulti 0 minmtu 68 maxmtu 65535 
+    netkit mode l2 type primary policy forward addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+2587: nk5509fafe@if2586: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether 6e:e3:c9:99:13:4a brd ff:ff:ff:ff:ff:ff link-netns b-netkit-l2-c promiscuity 0 allmulti 0 minmtu 68 maxmtu 65535 
+    netkit mode l2 type primary policy forward addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+### client netns
+2586: eth0@if2587: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 06:07:05:de:b6:20 brd ff:ff:ff:ff:ff:ff link-netnsid 0 promiscuity 0 allmulti 0 minmtu 68 maxmtu 65535 
+    netkit mode l2 type peer policy forward numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 524280 tso_max_segs 65535 gro_max_size 65536 gso_ipv4_max_size 65536 gro_ipv4_max_size 65536 
+    inet 10.71.0.3/16 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::407:5ff:fede:b620/64 scope link tentative proto kernel_ll 
+       valid_lft forever preferred_lft forever
+default via 10.71.0.1 dev eth0 onlink 
+10.71.0.0/16 dev eth0 proto kernel scope link src 10.71.0.3 
+### client eth0 offloads
+rx-checksumming: on
+tx-checksumming: on
+scatter-gather: on
+tcp-segmentation-offload: on
+generic-segmentation-offload: on
+generic-receive-offload: on
+large-receive-offload: off [fixed]

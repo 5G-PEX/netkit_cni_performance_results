@@ -1,0 +1,6 @@
+# started on Sat Sep 26 08:54:09 2026
+
+CPU4,10793676127,,cycles,6001965195,100.00,,
+CPU6,11640935915,,cycles,6001830139,100.00,,
+CPU4,9143031683,,instructions,6001962273,100.00,0.85,insn per cycle
+CPU6,25893418219,,instructions,6001829605,100.00,2.22,insn per cycle

@@ -1,0 +1,38 @@
+## netkit-isolate
+{
+  "cniVersion": "1.0.0",
+  "name": "nkb5-netkit-isolate",
+  "plugins": [
+    {
+      "type": "netkit-simple-cni",
+      "mode": "l3",
+      "device": "netkit",
+      "datapath": "bpf",
+      "gatewayDevice": "nkbgw0",
+      "ipMasq": true,
+      "ipam": {
+        "type": "host-local",
+        "subnet": "10.105.0.0/16",
+        "gateway": "10.105.0.1"
+      }
+    },
+    {
+      "type": "netkit-ext",
+      "extensions": [
+        "nk_isolate"
+      ],
+      "isolate": {
+        "group": 1
+      }
+    }
+  ]
+}
+### netkit_peer of nkaf8a32c6, in order
+6109: sched_cls  name nk_isolate_peer  tag 5bde4ceb84885161  gpl
+6046: sched_cls  name nk_peer  tag 4a70177bc033d44d  gpl
+### links
+nkae05c0b1@netkit_peer@nk_peer
+nkaf8a32c6@netkit_peer@nk_peer
+--
+nk8f591e5b@netkit_peer@nk_isolate_peer
+nkaf8a32c6@netkit_peer@nk_isolate_peer

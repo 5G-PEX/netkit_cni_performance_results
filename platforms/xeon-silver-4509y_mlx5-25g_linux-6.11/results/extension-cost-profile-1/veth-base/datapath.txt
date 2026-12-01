@@ -1,0 +1,25 @@
+## veth-base
+{
+  "cniVersion": "1.0.0",
+  "name": "nkb5-veth-base",
+  "plugins": [
+    {
+      "type": "netkit-simple-cni",
+      "mode": "l2",
+      "device": "veth",
+      "datapath": "bpf",
+      "gatewayDevice": "nkbgw0",
+      "ipMasq": true,
+      "ipam": {
+        "type": "host-local",
+        "subnet": "10.106.0.0/16",
+        "gateway": "10.106.0.1"
+      }
+    }
+  ]
+}
+### tcx_ingress of vte7e4331a, in order
+11150: sched_cls  name nk_ingress  tag ed651caf5e6a24ad  gpl
+### links
+vt5e878a2f@tcx_ingress@nk_ingress
+vte7e4331a@tcx_ingress@nk_ingress

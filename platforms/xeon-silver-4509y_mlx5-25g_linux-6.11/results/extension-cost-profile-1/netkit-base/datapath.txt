@@ -1,0 +1,25 @@
+## netkit-base
+{
+  "cniVersion": "1.0.0",
+  "name": "nkb5-netkit-base",
+  "plugins": [
+    {
+      "type": "netkit-simple-cni",
+      "mode": "l3",
+      "device": "netkit",
+      "datapath": "bpf",
+      "gatewayDevice": "nkbgw0",
+      "ipMasq": true,
+      "ipam": {
+        "type": "host-local",
+        "subnet": "10.100.0.0/16",
+        "gateway": "10.100.0.1"
+      }
+    }
+  ]
+}
+### netkit_peer of nkf14f0d8f, in order
+11149: sched_cls  name nk_peer  tag 4a70177bc033d44d  gpl
+### links
+nkca678282@netkit_peer@nk_peer
+nkf14f0d8f@netkit_peer@nk_peer

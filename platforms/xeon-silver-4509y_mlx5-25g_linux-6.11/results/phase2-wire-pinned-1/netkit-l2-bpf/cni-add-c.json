@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "nk258c33fa",
+      "mac": "46:a1:51:08:25:17"
+    },
+    {
+      "name": "eth0",
+      "mac": "d6:98:f1:70:57:01",
+      "sandbox": "/var/run/netns/b3-netkit-l2-bpf-c"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.92.0.2/16",
+      "gateway": "10.92.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.92.0.1"
+    }
+  ],
+  "dns": {}
+}

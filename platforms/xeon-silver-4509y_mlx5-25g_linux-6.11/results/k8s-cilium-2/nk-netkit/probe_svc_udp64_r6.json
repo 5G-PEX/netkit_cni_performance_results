@@ -1,0 +1,18 @@
+{
+  "deployment": "d2",
+  "host_forwarded": 3489940,
+  "client_tx": 2109774,
+  "server_rx": 2109472,
+  "nk_redirects": 0,
+  "window_s": 6,
+  "client": {
+    "cpu": "4",
+    "cycles": 24527804527,
+    "instructions": 50692008434
+  },
+  "server": {
+    "cpu": "2",
+    "cycles": 24440294418,
+    "instructions": 38975242130
+  }
+}

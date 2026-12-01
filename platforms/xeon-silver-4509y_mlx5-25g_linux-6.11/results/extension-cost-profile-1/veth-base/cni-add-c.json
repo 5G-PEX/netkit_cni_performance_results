@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "vte7e4331a",
+      "mac": "0a:85:de:0d:40:02"
+    },
+    {
+      "name": "eth0",
+      "mac": "96:01:c4:50:91:9a",
+      "sandbox": "/var/run/netns/b5-veth-base-c"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.106.0.3/16",
+      "gateway": "10.106.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.106.0.1"
+    }
+  ],
+  "dns": {}
+}

@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "vtdac1469e",
+      "mac": "4a:27:bc:6c:a3:0e"
+    },
+    {
+      "name": "eth0",
+      "mac": "a6:4c:8c:eb:ab:6f",
+      "sandbox": "/var/run/netns/b2-veth-bpf-s"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.82.0.2/16",
+      "gateway": "10.82.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.82.0.1"
+    }
+  ],
+  "dns": {}
+}

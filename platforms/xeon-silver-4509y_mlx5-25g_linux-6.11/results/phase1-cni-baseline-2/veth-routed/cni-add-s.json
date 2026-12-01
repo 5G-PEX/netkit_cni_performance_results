@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "vt3ed9194c",
+      "mac": "ea:48:4e:b1:59:22"
+    },
+    {
+      "name": "eth0",
+      "mac": "ce:d1:34:3e:06:4b",
+      "sandbox": "/var/run/netns/b-veth-routed-s"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.72.0.2/16",
+      "gateway": "10.72.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.72.0.1"
+    }
+  ],
+  "dns": {}
+}

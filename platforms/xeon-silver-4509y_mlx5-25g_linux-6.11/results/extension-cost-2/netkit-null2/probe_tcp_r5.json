@@ -1,0 +1,16 @@
+{
+  "host_forwarded": 0,
+  "redirects": 1663321,
+  "iso_passed": 0,
+  "window_s": 6,
+  "client": {
+    "cpu": "4",
+    "cycles": 24595283718,
+    "instructions": 20752386212
+  },
+  "server": {
+    "cpu": "2",
+    "cycles": 20799141554,
+    "instructions": 17326778280
+  }
+}

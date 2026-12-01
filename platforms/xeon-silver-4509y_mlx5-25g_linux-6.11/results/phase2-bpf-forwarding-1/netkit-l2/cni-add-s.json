@@ -1,0 +1,28 @@
+{
+  "cniVersion": "1.0.0",
+  "interfaces": [
+    {
+      "name": "nkba3218d5",
+      "mac": "9a:db:12:df:a5:73"
+    },
+    {
+      "name": "eth0",
+      "mac": "9a:14:35:29:1f:9e",
+      "sandbox": "/var/run/netns/b2-netkit-l2-s"
+    }
+  ],
+  "ips": [
+    {
+      "address": "10.84.0.2/16",
+      "gateway": "10.84.0.1",
+      "interface": 1
+    }
+  ],
+  "routes": [
+    {
+      "dst": "0.0.0.0/0",
+      "gw": "10.84.0.1"
+    }
+  ],
+  "dns": {}
+}

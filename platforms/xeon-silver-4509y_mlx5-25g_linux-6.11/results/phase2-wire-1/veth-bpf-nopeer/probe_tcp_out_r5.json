@@ -1,0 +1,37 @@
+{
+  "host_forwarded": 0,
+  "bpf": {
+    "peer_redirect": 0,
+    "peer_miss": 0,
+    "ing_redirect": 281868,
+    "ing_miss": 0,
+    "peer_wire": 0,
+    "ing_wire": 321129
+  },
+  "cpu": {
+    "1": {
+      "busy": 0.7602,
+      "user": 0.0000,
+      "sys": 0.0066,
+      "softirq": 0.7536
+    },
+    "2": {
+      "busy": 0.6083,
+      "user": 0.0133,
+      "sys": 0.5950,
+      "softirq": 0.0000
+    },
+    "4": {
+      "busy": 0.5655,
+      "user": 0.0051,
+      "sys": 0.5255,
+      "softirq": 0.0349
+    },
+    "6": {
+      "busy": 0.2620,
+      "user": 0.0000,
+      "sys": 0.0051,
+      "softirq": 0.2569
+    }
+  }
+}

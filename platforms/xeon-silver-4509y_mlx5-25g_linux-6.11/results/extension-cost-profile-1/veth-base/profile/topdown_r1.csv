@@ -1,0 +1,23 @@
+# started on Sat Sep 26 22:16:54 2026
+
+122982298422,,TOPDOWN.SLOTS,5009047232,100.00,26.0,%  tma_backend_bound
+,,,,,2.4,%  tma_bad_speculation
+,,,,,36.2,%  tma_frontend_bound
+,,,,,35.4,%  tma_retiring
+,,,,,9.1,%  tma_core_bound
+,,,,,5.1,%  tma_heavy_operations
+,,,,,30.3,%  tma_light_operations
+,,,,,16.9,%  tma_memory_bound
+,,,,,2.4,%  tma_branch_mispredicts
+,,,,,21.7,%  tma_fetch_bandwidth
+,,,,,14.5,%  tma_fetch_latency
+,,,,,0.1,%  tma_machine_clears
+43405517090,,topdown-retiring,5009047232,100.00,,
+44370084136,,topdown-fe-bound,5009047232,100.00,,
+20738191498,,topdown-mem-bound,5009047232,100.00,,
+31830712532,,topdown-be-bound,5009047232,100.00,,
+6269685801,,topdown-heavy-ops,5009047232,100.00,,
+2893701139,,topdown-br-mispredict,5009047232,100.00,,
+17844490359,,topdown-fetch-lat,5009047232,100.00,,
+2893701139,,topdown-bad-spec,5009047232,100.00,,
+62991511,,INT_MISC.UOP_DROPPING,5009046032,100.00,,

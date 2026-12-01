@@ -1,0 +1,27 @@
+{
+  "host_forwarded": 847092,
+  "bpf": {
+    "peer_redirect": 0,
+    "ing_redirect": 0,
+    "ing_miss": 546714,
+    "peer_wire": 0,
+    "ing_wire": 0
+  },
+  "window_s": 6,
+  "nic": {
+    "rx_packets": 12237524,
+    "rx_bytes": 18526887084,
+    "tx_packets": 181270,
+    "tx_bytes": 11966856
+  },
+  "client": {
+    "cpu": "4",
+    "cycles": 10799142770,
+    "instructions": 8994563513
+  },
+  "irq": {
+    "cpu": "6",
+    "cycles": 11578909312,
+    "instructions": 25656430791
+  }
+}

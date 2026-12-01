@@ -1,0 +1,25 @@
+{
+    "cniVersion": "1.0.0",
+    "interfaces": [
+        {
+            "mac": "6e:e3:34:cf:a6:13",
+            "name": "nkb2-br0"
+        },
+        {
+            "mac": "52:9a:5f:f6:72:0a",
+            "name": "veth5c04a634"
+        },
+        {
+            "mac": "52:89:5b:01:22:1c",
+            "name": "eth0",
+            "sandbox": "/var/run/netns/b2-linux-bridge-c"
+        }
+    ],
+    "ips": [
+        {
+            "address": "10.86.0.3/16",
+            "gateway": "10.86.0.1",
+            "interface": 2
+        }
+    ]
+}
